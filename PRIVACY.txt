@@ -1,0 +1,19 @@
+Informativa sulla privacy di AstraCast
+24 dicembre 2026
+
+Per assistenza e domande su AstraCast consulta https://github.com/SineFromAbove/AstraCast/issues.
+
+Navigazione
+AstraCast non richiede un account. Gli indirizzi aperti sono inviati ai siti visitati. Le ricerche digitate nella barra vengono inviate a DuckDuckGo. I siti possono ricevere il tuo indirizzo IP, usare cookie e memoria web e trattare dati secondo le proprie informative. Puoi controllare i cookie di terze parti nelle impostazioni.
+
+Dati sul telefono
+Preferenze, schede, indirizzi, cronologia, segnalibri, playlist e contenuti recenti possono restare sul dispositivo fino alla loro rimozione. In Impostazioni, Cancella dati di navigazione rimuove cronologia, cookie e cache, conservando i segnalibri. Per azzerare i dati locali usa Cancella spazio di archiviazione nelle impostazioni Android dell’app. Download e copie esportate restano dove li hai salvati. Eliminali separatamente. Le copie possono contenere indirizzi privati.
+
+Riproduzione e trasmissione
+L’app accede ai file che selezioni e cerca ricevitori sulla rete locale. Quando avvii la trasmissione, il ricevitore può ottenere indirizzi multimediali, titoli e contenuti scelti. Il telefono può servire il contenuto via HTTP locale e usare i cookie del sito nelle richieste all’origine. Le connessioni HTTP, incluse alcune comunicazioni DLNA, non sono cifrate. Usa reti e ricevitori fidati. Il sito che fornisce un video può ricevere richieste dal telefono o dalla TV.
+
+Google Cast
+L’SDK Google Cast invia a Google dati tecnici sulle interazioni con i dispositivi Cast e informazioni sull’app, sulle funzioni e sulla versione dell’SDK per analisi e diagnostica. Per dettagli consulta https://policies.google.com/privacy e https://developers.google.com/cast/docs/android_sender/data_disclosure.
+
+Assistenza
+Le segnalazioni su GitHub sono pubbliche. Il nome utente e il contenuto della segnalazione possono essere visibili a chiunque. Non inserire dati personali, password, indirizzi di rete o link privati. Per la gestione dei dati del tuo account consulta https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement.
